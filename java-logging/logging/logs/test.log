@@ -1,0 +1,26 @@
+2025-08-06 09:24:54 INFO  INFO 레벨 메세지
+2025-08-06 09:24:54 ERROR Error
+java.lang.ArithmeticException: / by zero
+	at dev.step02_exlib.Log4JTest.main(Log4JTest.java:19) [bin/:?]
+2025-08-06 09:25:18 ERROR Error
+java.lang.ArithmeticException: / by zero
+	at dev.step02_exlib.Log4JTest.main(Log4JTest.java:19) [bin/:?]
+2025-08-06 09:28:48 ERROR Error
+java.lang.ArithmeticException: / by zero
+	at dev.step02_exlib.Log4JTest.main(Log4JTest.java:19) [bin/:?]
+2025-08-06 09:28:54 ERROR Error
+java.lang.ArithmeticException: / by zero
+	at dev.step02_exlib.Log4JTest.main(Log4JTest.java:19) [bin/:?]
+2025-08-06 09:29:30 ERROR Error
+java.lang.ArithmeticException: / by zero
+	at dev.step02_exlib.Log4JTest.main(Log4JTest.java:19) [bin/:?]
+2025-08-06 09:41:46 INFO  INFO 레벨 메세지
+2025-08-06 09:41:46 ERROR Error
+java.lang.ArithmeticException: / by zero
+	at dev.step02_exlib.Log4JTest.main(Log4JTest.java:19) [bin/:?]
+2025-08-06 09:45:30 INFO  INFO 레벨 메세지
+2025-08-06 09:45:30 ERROR Error
+java.lang.ArithmeticException: / by zero
+	at dev.step02_exlib.Log4JTest.main(Log4JTest.java:19) [bin/:?]
+2025-08-06 11:18:54 INFO  INFO 메세지
+2025-08-06 11:22:17 INFO  INFO 메세지

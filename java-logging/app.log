@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-08-05T06:06:17.690224300Z</date>
+  <millis>1754373977690</millis>
+  <nanos>224300</nanos>
+  <sequence>0</sequence>
+  <logger>Step03UsingHandler</logger>
+  <level>INFO</level>
+  <class>dev.step01_basic.Step03UsingHandler</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>INFO 레벨의 로그 메시지입니다.</message>
+</record>
+<record>
+  <date>2025-08-05T06:06:17.719634800Z</date>
+  <millis>1754373977719</millis>
+  <nanos>634800</nanos>
+  <sequence>1</sequence>
+  <logger>Step03UsingHandler</logger>
+  <level>WARNING</level>
+  <class>dev.step01_basic.Step03UsingHandler</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>WARNING 레벨의 로그 메시지입니다.</message>
+</record>
+</log>

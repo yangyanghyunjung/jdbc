@@ -1,0 +1,10 @@
+package dev.syntax.step05_overloading;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
